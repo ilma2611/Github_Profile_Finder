@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GitHub Profile Finder</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Theme Button -->
+
+    <button class="theme-btn" id="themeBtn">
+
+        <i class="fa-solid fa-moon"></i>
+
+    </button>
+
+    <div class="container">
+
+        <h1>
+            <i class="fa-brands fa-github"></i>
+            GitHub Profile Finder
+        </h1>
+
+        <p class="subtitle">
+            Search any GitHub user instantly.
+        </p>
+
+        <!-- Search Box -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter GitHub Username">
+
+            <button id="searchBtn">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Search
+
+            </button>
+
+        </div>
+
+        <!-- Loader -->
+
+        <div class="loader" id="loader">
+
+            <div class="spinner"></div>
+
+            <p>Loading...</p>
+
+        </div>
+
+        <!-- Error -->
+
+        <div class="error" id="error">
+
+            <i class="fa-solid fa-circle-exclamation"></i>
+
+            <span id="errorText"></span>
+
+        </div>
+
+        <!-- Profile Card -->
+
+        <div class="card" id="card">
+
+            <div class="top">
+
+                <img id="avatar" src="" alt="Avatar">
+
+                <div>
+
+                    <h2 id="name"></h2>
+
+                    <p id="usernameText"></p>
+
+                    <p id="bio"></p>
+
+                </div>
+
+            </div>
+
+            <div class="info">
+
+                <div>
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <span id="location"></span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-building"></i>
+
+                    <span id="company"></span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-calendar"></i>
+
+                    <span id="joined"></span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-link"></i>
+
+                    <a id="website"
+                        target="_blank"></a>
+
+                </div>
+
+            </div>
+
+            <!-- Stats -->
+
+            <div class="stats">
+
+                <div>
+
+                    <h3 id="followers"></h3>
+
+                    <span>Followers</span>
+
+                </div>
+
+                <div>
+
+                    <h3 id="following"></h3>
+
+                    <span>Following</span>
+
+                </div>
+
+                <div>
+
+                    <h3 id="repos"></h3>
+
+                    <span>Repositories</span>
+
+                </div>
+
+                <div>
+
+                    <h3 id="gists"></h3>
+
+                    <span>Gists</span>
+
+                </div>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <a
+                    id="profileLink"
+                    target="_blank"
+                    class="visit">
+
+                    Visit Profile
+
+                </a>
+
+                <button id="copyBtn">
+
+                    Copy URL
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Latest Repositories -->
+
+        <div class="repo-section">
+
+            <h2>
+
+                Latest Repositories
+
+            </h2>
+
+            <div id="reposContainer">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
